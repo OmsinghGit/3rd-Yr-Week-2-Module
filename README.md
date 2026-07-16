@@ -1,8 +1,6 @@
 # Week 2 Module
 
-Programming Practice Week 2 Solutions for Data Structures and Algorithms (DSA).
-
----
+Solutions for Week 2 DSA programming practice covering Searching and Sorting algorithms.
 
 ## 📂 Repository Structure
 
@@ -10,87 +8,43 @@ Programming Practice Week 2 Solutions for Data Structures and Algorithms (DSA).
 3rd-Yr-Week-2-Module
 │
 ├── PDF_Submission
-│   └── Week2_Final_Submission.pdf
-│
 ├── Output_Screenshots
-│   ├── 01_Linear_Search.png
-│   ├── 02_Binary_Search.png
-│   ├── 03_Bubble_Sort.png
-│   ├── 04_Insertion_Sort.png
-│   └── 05_Selection_Sort.png
-│
 ├── Source_Code
-│   │
 │   ├── Searching
-│   │   ├── 01_Linear_Search.cpp
-│   │   └── 02_Binary_Search.cpp
-│   │
 │   └── Sorting
-│       ├── 03_Bubble_Sort.cpp
-│       ├── 04_Insertion_Sort.cpp
-│       └── 05_Selection_Sort.cpp
-│
 └── README.md
 ```
 
----
+## 📚 Topics Covered
 
-## 🔍 Searching Algorithms
+### Searching
+- Linear Search
+- Binary Search
 
-### 1. Linear Search
-Fraud Transaction Detection using Linear Search.
+### Sorting
+- Bubble Sort
+- Insertion Sort
+- Selection Sort
 
-### 2. Binary Search
-Server Log Search using Binary Search.
-
----
-
-## 📊 Sorting Algorithms
-
-### 3. Bubble Sort
-Employee Salary Sorting.
-
-### 4. Insertion Sort
-Website Response Time Sorting.
-
-### 5. Selection Sort
-Bug Report Prioritization.
-
----
-
-## 🛠️ Language Used
+## 💻 Language
 
 - C++
 
----
+## 📌 Contents
 
-## 📸 Output Screenshots
+- Source Code
+- Output Screenshots
+- Final PDF Submission
 
-All program outputs are available inside the `Output_Screenshots` folder.
+## 🎯 Purpose
 
----
-
-## 📄 PDF Submission
-
-The final assignment PDF is available in the `PDF_Submission` folder.
-
----
-
-## 🎯 Objective
-
-This repository was created to:
-
-- Practice Searching Algorithms
-- Practice Sorting Algorithms
-- Strengthen DSA fundamentals
-- Maintain a structured GitHub repository
-- Track weekly programming assignments
+- Practice core DSA concepts
+- Improve problem-solving skills
+- Maintain weekly programming assignments
 
 ---
 
-## 👨‍💻 Author
-
-**Om Singh**
+**Author:** Om Singh
 
 - GitHub: https://github.com/OmsinghGit
 - LinkedIn: https://linkedin.com/in/omsingh1-tech
